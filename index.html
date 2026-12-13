@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Goodies Hub — woven storage baskets for homes and the shops that sell them. Cotton rope baskets, wholesale & custom, shipping to Europe and the US." />
+<link rel="icon" href="data:," />
+<title>Goodies Hub — Woven Storage Baskets | Wholesale &amp; Custom</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#faf7f1; --surface:#ffffff; --surface-2:#f1eadf;
+    --ink:#22301f; --ink-soft:#4c5a49; --line:#ddd3c0;
+    --green:#1f4d2e; --green-deep:#173b23; --green-ink:#ffffff;
+    --clay:#b45a2d; --tan:#c9a86a;
+    --chip:#eef2e9;
+    --shadow:0 10px 30px rgba(31,50,28,.10);
+    --radius:14px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#12160f; --surface:#1b2016; --surface-2:#232a1d;
+      --ink:#e9e7db; --ink-soft:#b9bfae; --line:#39412f;
+      --green:#7fb069; --green-deep:#2c4a33; --green-ink:#0f160c;
+      --clay:#d98a54; --tan:#c9a86a;
+      --chip:#26301f;
+      --shadow:0 10px 30px rgba(0,0,0,.45);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55}
+  h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.15;margin:0;font-weight:600}
+  img{display:block;max-width:100%}
+  a{color:var(--green)}
+  button,[role="button"],select,summary,input,textarea{font:inherit}
+  button,[role="button"],select,summary,input:not([type="checkbox"]){min-height:2.75rem}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;gap:18px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+  .mono{width:44px;height:44px;flex:0 0 44px;border-radius:50%;background:var(--green);color:#f3ead2;display:grid;place-items:center;font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:19px;letter-spacing:.5px;box-shadow:inset 0 0 0 2px rgba(243,234,210,.35)}
+  @media (prefers-color-scheme: dark){.mono{color:#14230f}}
+  .brand b{font-family:"Source Serif 4",Georgia,serif;font-size:20px;display:block;line-height:1.1}
+  .brand .sub{font-size:12px;color:var(--ink-soft);letter-spacing:.08em;text-transform:uppercase}
+  nav.main{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+  nav.main a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+  nav.main a:hover{background:var(--surface-2)}
+  .cartbtn{margin-left:8px;background:var(--green);color:var(--green-ink);border:0;border-radius:999px;padding:10px 18px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+  .cartbtn .n{background:var(--clay);color:#fff;border-radius:999px;min-width:24px;height:24px;display:grid;place-items:center;font-size:13px;padding:0 6px}
+  @media (max-width:760px){ nav.main{display:none} .cartbtn{margin-left:auto} }
+
+  /* Hero */
+  .hero{padding:44px 0 10px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+  .hero h1{font-size:clamp(34px,5.2vw,56px);font-weight:700}
+  .hero h1 em{font-style:italic;color:var(--clay)}
+  .hero p.lede{font-size:18px;color:var(--ink-soft);max-width:34em;margin:18px 0 26px}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:12px 24px;font-weight:600;text-decoration:none;cursor:pointer;border:1px solid transparent;min-height:48px}
+  .btn-solid{background:var(--green);color:var(--green-ink)}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn-clay{background:var(--clay);color:#fff}
+  .hero-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+  .hero-img img{width:100%;height:520px;object-fit:cover}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0 6px}
+  .fact{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+  .fact b{font-family:"Source Serif 4",Georgia,serif;font-size:24px;display:block}
+  .fact span{color:var(--ink-soft);font-size:14px}
+  @media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-img img{height:340px}.facts{grid-template-columns:repeat(2,1fr)}}
+
+  section{padding:52px 0 8px}
+  .sec-head{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:8px}
+  .sec-head h2{font-size:clamp(26px,3.4vw,36px)}
+  .sec-head p{color:var(--ink-soft);max-width:38em;margin:8px 0 0}
+
+  /* Filters + products */
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 22px}
+  .filters button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 16px;cursor:pointer;font-weight:500;min-height:44px}
+  .filters button[aria-pressed="true"]{background:var(--green);color:var(--green-ink);border-color:var(--green)}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  @media (max-width:1020px){.grid{grid-template-columns:repeat(3,1fr)}}
+  @media (max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:430px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .card .ph{aspect-ratio:1/1;overflow:hidden;background:var(--surface-2)}
+  .card .ph img{width:100%;height:100%;object-fit:cover}
+  .card .body{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .tag{align-self:flex-start;background:var(--chip);color:var(--green);font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:4px 10px}
+  @media (prefers-color-scheme: dark){.tag{color:var(--tan)}}
+  .card h3{font-size:19px}
+  .card p{margin:0;color:var(--ink-soft);font-size:14px}
+  .card .meta{font-size:13px;color:var(--ink-soft)}
+  .card .foot{margin-top:auto;padding-top:12px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .price-note{font-size:13px;font-weight:600;color:var(--clay)}
+  .add{border:0;background:var(--green);color:var(--green-ink);border-radius:999px;padding:9px 16px;font-weight:600;cursor:pointer;min-height:44px;white-space:nowrap}
+  .add.added{background:var(--clay);color:#fff}
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:22px}
+  @media (max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:480px){.steps{grid-template-columns:1fr}}
+  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .step .num{font-family:"Source Serif 4",Georgia,serif;font-size:30px;color:var(--clay);font-weight:700}
+  .step h3{font-size:18px;margin:6px 0}
+  .step p{margin:0;color:var(--ink-soft);font-size:14px}
+
+  /* Wholesale split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;margin-top:14px}
+  @media (max-width:860px){.split{grid-template-columns:1fr}}
+  .split img{border-radius:20px;height:420px;width:100%;object-fit:cover;box-shadow:var(--shadow)}
+  .ticks{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
+  .ticks li{display:flex;gap:12px;align-items:flex-start}
+  .ticks .tick{flex:0 0 26px;width:26px;height:26px;border-radius:50%;background:var(--green);color:var(--green-ink);display:grid;place-items:center;font-size:14px;font-weight:700;margin-top:2px}
+  .ticks b{display:block}
+  .ticks span{color:var(--ink-soft);font-size:14px}
+
+  /* Rooms */
+  .rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+  @media (max-width:860px){.rooms{grid-template-columns:1fr}}
+  .room{position:relative;border-radius:var(--radius);overflow:hidden;min-height:230px}
+  .room img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .room .cap{position:absolute;left:0;right:0;bottom:0;padding:38px 18px 14px;background:linear-gradient(transparent,rgba(12,20,10,.78));color:#fff}
+  .room .cap b{font-family:"Source Serif 4",Georgia,serif;font-size:20px;display:block}
+  .room .cap span{font-size:14px;opacity:.9}
+
+  /* FAQ */
+  details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:6px 18px;margin-top:12px}
+  summary{cursor:pointer;font-weight:600;padding:10px 0;min-height:44px;display:flex;align-items:center}
+  details p{color:var(--ink-soft);margin:0 0 14px}
+
+  /* Contact */
+  .contact-band{margin:56px 0 0;background:var(--green-deep);color:#f2efe4;border-radius:22px;padding:36px}
+  @media (prefers-color-scheme: dark){.contact-band{background:var(--surface-2);color:var(--ink)}}
+  .contact-band h2{font-size:clamp(24px,3vw,32px)}
+  .contact-band p{opacity:.88;max-width:40em}
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+  @media (max-width:760px){.contact-grid{grid-template-columns:1fr}}
+  .cbox{border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:18px}
+  @media (prefers-color-scheme: dark){.cbox{border-color:var(--line)}}
+  .cbox b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;opacity:.75;margin-bottom:6px}
+  .cbox a{color:inherit;font-weight:600;font-size:17px;word-break:break-all}
+  footer{padding:30px 0 46px;color:var(--ink-soft);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:20px}
+
+  /* Drawer */
+  .scrim{position:fixed;inset:0;background:rgba(10,16,8,.5);opacity:0;pointer-events:none;transition:opacity .2s;z-index:60}
+  .scrim.open{opacity:1;pointer-events:auto}
+  .drawer{position:fixed;top:0;right:0;height:100dvh;width:min(430px,100vw);background:var(--surface);z-index:70;transform:translateX(105%);transition:transform .25s ease;display:flex;flex-direction:column;box-shadow:-12px 0 40px rgba(0,0,0,.25)}
+  .drawer[hidden]{display:none}
+  .drawer.open{transform:none}
+  .drawer header{position:static;background:var(--surface);border-bottom:1px solid var(--line);padding:16px 18px;display:flex;align-items:center;justify-content:space-between}
+  .drawer header h2{font-size:22px}
+  .iconbtn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:50%;width:44px;height:44px;cursor:pointer;font-size:18px}
+  .drawer .items{overflow-y:auto;padding:14px 18px;flex:1}
+  .empty{color:var(--ink-soft);text-align:center;padding:34px 10px}
+  .line-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .line-item img{width:64px;height:64px;border-radius:10px;object-fit:cover;flex:0 0 64px}
+  .line-item .li-body{flex:1;min-width:0}
+  .line-item b{font-size:15px;display:block}
+  .qty{display:inline-flex;align-items:center;gap:2px;border:1px solid var(--line);border-radius:999px;margin-top:6px}
+  .qty button{width:38px;height:38px;min-height:38px;border:0;background:transparent;color:var(--ink);cursor:pointer;font-size:17px;border-radius:50%}
+  .qty output{min-width:30px;text-align:center;font-weight:600}
+  .remove{border:0;background:transparent;color:var(--clay);cursor:pointer;font-weight:600;padding:8px;min-height:44px}
+  .drawer form{border-top:1px solid var(--line);padding:16px 18px 20px;display:grid;gap:10px;background:var(--surface)}
+  .drawer form label{font-size:13px;font-weight:600;display:grid;gap:5px}
+  .drawer input,.drawer textarea,.drawer select{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink);width:100%}
+  .drawer textarea{min-height:64px;resize:vertical}
+  .send-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .send-row .btn{width:100%}
+  .copyrow{display:flex;gap:10px;align-items:center}
+  .copyrow .btn{flex:1}
+  .toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,80px);background:var(--green-deep);color:#fff;padding:12px 20px;border-radius:999px;font-weight:600;z-index:90;transition:transform .25s;box-shadow:var(--shadow);max-width:92vw;text-align:center}
+  @media (prefers-color-scheme: dark){.toast{background:var(--green);color:var(--green-ink)}}
+  .toast.show{transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Goodies Hub home">
+      <span class="mono" aria-hidden="true">GH</span>
+      <span><b>Goodies Hub</b><span class="sub">Woven Storage Baskets</span></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#shop">Shop</a>
+      <a href="#wholesale">Wholesale</a>
+      <a href="#custom">Custom</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="cartbtn" id="openCart" type="button" aria-haspopup="dialog">
+      Enquiry list <span class="n" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <h1>Woven baskets for tidy homes — <em>and the shops that sell them.</em></h1>
+        <p class="lede">Goodies Hub supplies cotton rope storage baskets, lidded baskets, laundry hampers and natural-fibre organisers to independent home-goods shops, boutiques and online sellers across Europe and the US. Wholesale and custom orders welcome.</p>
+        <div class="cta-row">
+          <a class="btn btn-solid" href="#shop">Browse the collection</a>
+          <a class="btn btn-ghost" href="#wholesale">Wholesale &amp; custom</a>
+        </div>
+        <div class="facts">
+          <div class="fact"><b>Full range</b><span>more styles in the full catalogue — just ask</span></div>
+          <div class="fact"><b>Cotton rope</b><span>our core material, soft &amp; sturdy</span></div>
+          <div class="fact"><b>Custom</b><span>sizes, colours &amp; your label</span></div>
+          <div class="fact"><b>EU &amp; US</b><span>shipping for trade orders</span></div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="assets/hero-laundry.jpg" alt="Tall two-tone cotton rope basket with handles holding a throw blanket beside a bedside cabinet" />
+      </div>
+    </div>
+  </div>
+
+  <!-- SHOP -->
+  <section id="shop">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>The collection</h2>
+          <p>Add the styles you like to your enquiry list, send it in one message, and we reply with wholesale pricing and shipping for your country. Retail shoppers are welcome too — just send an enquiry.</p>
+        </div>
+      </div>
+      <div class="filters" role="group" aria-label="Filter products">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="cotton" aria-pressed="false">Cotton rope</button>
+        <button type="button" data-filter="lidded" aria-pressed="false">Lidded &amp; sets</button>
+        <button type="button" data-filter="bathroom" aria-pressed="false">Bathroom</button>
+        <button type="button" data-filter="natural" aria-pressed="false">Natural fibre</button>
+      </div>
+      <div class="grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- HOW ORDERING WORKS -->
+  <section id="ordering">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>How ordering works</h2></div></div>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><h3>Pick your styles</h3><p>Browse the collection and add quantities to your enquiry list — mix styles, sizes and colours freely.</p></div>
+        <div class="step"><div class="num">2</div><h3>Send one enquiry</h3><p>Send the list by WhatsApp or email with your business name and country. No account, no checkout forms.</p></div>
+        <div class="step"><div class="num">3</div><h3>Get a written quote</h3><p>We reply with per-style wholesale pricing, shipping options to your address and a proforma invoice.</p></div>
+        <div class="step"><div class="num">4</div><h3>Confirm &amp; we ship</h3><p>Payment terms are agreed in writing before production. Orders are packed and shipped to the EU and US.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHOLESALE -->
+  <section id="wholesale">
+    <div class="wrap">
+      <div class="split">
+        <img src="assets/baskets-nesting.jpg" alt="Set of three nested natural woven baskets with twisted rope rims and handles" />
+        <div>
+          <h2 style="font-size:clamp(26px,3.4vw,36px)">Built for independent retailers</h2>
+          <p style="color:var(--ink-soft)">This range is made for small home-goods shops, gift boutiques, nursery stores and online sellers — baskets that look good on a shelf and survive daily use at home.</p>
+          <ul class="ticks">
+            <li><span class="tick">✓</span><div><b>Trade pricing on every style</b><span>Send an enquiry list and we quote per style, including shipping to your country.</span></div></li>
+            <li><span class="tick">✓</span><div><b>Samples &amp; trial orders</b><span>Start small: order samples or a trial batch before committing to a full range.</span></div></li>
+            <li><span class="tick">✓</span><div><b>Nursery-ready bestsellers</b><span>Divided caddies, toy baskets and lidded styles sized for baby and kids' rooms.</span></div></li>
+            <li><span class="tick">✓</span><div><b>One contact, start to finish</b><span>You deal with us directly by WhatsApp or email — quotes, photos and shipping updates from the same person.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOM -->
+  <section id="custom">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <h2 style="font-size:clamp(26px,3.4vw,36px)">Custom sizes, colours &amp; labels</h2>
+          <p style="color:var(--ink-soft)">Selling under your own brand, or need a basket that fits a specific shelf, stair or changing table? Most cotton rope styles can be made to order.</p>
+          <ul class="ticks">
+            <li><span class="tick">✓</span><div><b>Custom dimensions</b><span>Tell us the space — we adjust diameter, height and shape to match.</span></div></li>
+            <li><span class="tick">✓</span><div><b>Colour matching</b><span>Core neutrals year-round, plus seasonal and two-tone combinations.</span></div></li>
+            <li><span class="tick">✓</span><div><b>Your label &amp; packaging</b><span>Private-label tags and retail packaging available on custom runs.</span></div></li>
+          </ul>
+          <div class="cta-row" style="margin-top:22px">
+            <a class="btn btn-solid" href="#contact">Ask about a custom order</a>
+          </div>
+        </div>
+        <img src="assets/basket-lidded.jpg" alt="Two-tone white and khaki cotton rope basket with a fitted lid and loop handle" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ROOMS -->
+  <section id="rooms">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>One basket, every room</h2></div></div>
+      <div class="rooms">
+        <div class="room"><img src="assets/hero-laundry.jpg" alt="Tall cotton rope basket used for blankets in a bedroom" /><div class="cap"><b>Living room &amp; bedroom</b><span>Blankets, throws, cushions and laundry</span></div></div>
+        <div class="room"><img src="assets/basket-caddy.jpg" alt="Blue cotton rope divided caddy with carry handles" /><div class="cap"><b>Nursery</b><span>Nappy caddies, toys and changing-table order</span></div></div>
+        <div class="room"><img src="assets/basket-bathroom-tray.jpg" alt="Woven bathroom tray holding spare toilet rolls and a plant" /><div class="cap"><b>Bathroom</b><span>Spare rolls, towels and countertop trays</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>About Goodies Hub</h2></div></div>
+      <p style="color:var(--ink-soft);max-width:46em">Goodies Hub is a woven storage basket supplier focused on one thing done well: baskets people actually use every day. Our core range is cotton rope — soft enough for nurseries, sturdy enough for laundry — with a smaller line of natural-fibre baskets and home organisers alongside it. We work directly with independent shops and online sellers in Europe and the US, handling wholesale and custom orders personally, from the first enquiry to the delivery update.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>Questions from retailers</h2></div></div>
+      <details>
+        <summary>How do I get wholesale prices?</summary>
+        <p>Add the styles you like to the enquiry list and send it with your business name and country. We reply with per-style trade pricing and shipping — prices depend on style, quantity and destination, so we quote each enquiry individually rather than posting one list.</p>
+      </details>
+      <details>
+        <summary>Is there a minimum order?</summary>
+        <p>Minimums vary by style and are confirmed in your quote. Samples and small trial orders are available on most styles, so you can test a range before ordering more.</p>
+      </details>
+      <details>
+        <summary>How do I pay?</summary>
+        <p>Every order is confirmed with a written quote and proforma invoice, and payment terms are agreed in writing before anything is produced or shipped. We will walk you through the options when we quote.</p>
+      </details>
+      <details>
+        <summary>Can you make our size or colour, with our label?</summary>
+        <p>Yes — most cotton rope styles can be made in custom dimensions and colours, and private-label tags and packaging can be added on custom runs. Tell us what you have in mind in your enquiry.</p>
+      </details>
+      <details>
+        <summary>Which countries do you ship to?</summary>
+        <p>Our trade customers are mainly in Europe and the US. If you are elsewhere, send an enquiry and we will confirm shipping for your country in the quote.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <div class="wrap">
+    <div class="contact-band" id="contact">
+      <h2>Talk to us about an order</h2>
+      <p>Send your enquiry list, ask for the full catalogue, or tell us about a custom idea — we reply personally, usually within one working day.</p>
+      <div class="contact-grid">
+        <div class="cbox"><b>WhatsApp</b><a href="https://wa.me/8613812631474" target="_blank" rel="noopener">+86 138 1263 1474</a></div>
+        <div class="cbox"><b>Email</b><a href="mailto:erickezhang@gmail.com">erickezhang@gmail.com</a></div>
+        <div class="cbox"><b>Facebook page</b><span style="font-weight:600;font-size:17px">Goodies Hub Woven Storage Baskets</span></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Goodies Hub — Woven Storage Baskets. Wholesale &amp; custom, shipping to Europe &amp; the US.</span>
+      <span><a href="#shop">Shop</a> · <a href="#wholesale">Wholesale</a> · <a href="#faq">FAQ</a></span>
+    </div>
+  </footer>
+</main>
+
+<!-- ENQUIRY DRAWER -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+  <header>
+    <h2 id="drawerTitle">Your enquiry list</h2>
+    <button class="iconbtn" id="closeCart" type="button" aria-label="Close enquiry list">✕</button>
+  </header>
+  <div class="items" id="cartItems"></div>
+  <form id="enquiryForm">
+    <label>Your name
+      <input id="fName" type="text" autocomplete="name" placeholder="e.g. Meg" />
+    </label>
+    <label>Business / shop (if trade)
+      <input id="fBiz" type="text" autocomplete="organization" placeholder="e.g. Pwts" />
+    </label>
+    <label>Country
+      <input id="fCountry" type="text" autocomplete="country-name" placeholder="e.g. United Kingdom" />
+    </label>
+    <label>Anything else? Sizes, colours, quantities…
+      <textarea id="fNote" placeholder="Tell us what you need"></textarea>
+    </label>
+    <div class="send-row">
+      <button class="btn btn-clay" id="sendWhats" type="button">Send via WhatsApp</button>
+      <button class="btn btn-solid" id="sendMail" type="button">Send via Email</button>
+    </div>
+    <div class="copyrow">
+      <button class="btn btn-ghost" id="copySummary" type="button">Copy order summary</button>
+    </div>
+  </form>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+var PRODUCTS = [
+  { id:"chunky",  name:"Chunky Weave Cotton Rope Basket", cat:"cotton",   tag:"Cotton rope", img:"assets/basket-chunky.jpg", alt:"Chunky woven off-white cotton rope basket", desc:"Hand-finished chunky weave with a soft, sculptural rim. A living-room staple for throws, cushions and magazines.", meta:"Open top · several sizes" },
+  { id:"smallwhite", name:"Small White Cotton Rope Basket", cat:"cotton", tag:"Cotton rope", img:"assets/basket-small-white.jpg", alt:"Small white coiled cotton rope basket", desc:"The everyday small organiser — bedside tables, shelves, entryways and desk corners.", meta:"Open top · white & neutrals" },
+  { id:"lidded",  name:"Lidded Cotton Rope Basket", cat:"lidded",  tag:"Lidded", img:"assets/basket-lidded.jpg", alt:"Two-tone cotton rope basket with fitted lid and loop handle", desc:"Keeps the clutter out of sight. Two-tone white & khaki with a fitted lid and loop handle.", meta:"S Ø22 × H14 cm · L Ø28 × H18 cm" },
+  { id:"caddy",   name:"Divided Rope Caddy with Handles", cat:"cotton", tag:"Nursery", img:"assets/basket-caddy.jpg", alt:"Cotton rope divided caddy with two carry handles", desc:"Removable dividers and sturdy carry handles — made for nappies and nursery kit, just as handy for crafts and cleaning.", meta:"Divided interior · colours on request" },
+  { id:"laundry", name:"Tall Two-Tone Laundry & Blanket Basket", cat:"cotton", tag:"Cotton rope", img:"assets/hero-laundry.jpg", alt:"Tall two-tone cotton rope laundry basket with handles holding a throw", desc:"Our tallest rope basket, in a black & natural two-tone weave. Laundry, blankets and big soft toys.", meta:"Tall shape · rope handles" },
+  { id:"nesting", name:"Nesting Basket Set of 3", cat:"lidded", tag:"Set of 3", img:"assets/baskets-nesting.jpg", alt:"Set of three nested natural woven baskets with handles", desc:"Three sizes that nest inside each other — shelf-friendly for shops, endlessly useful at home.", meta:"Set of 3 · nests for shipping" },
+  { id:"bathtray", name:"Bathroom Tray Basket", cat:"bathroom", tag:"Bathroom", img:"assets/basket-bathroom-tray.jpg", alt:"Woven bathroom tray basket holding spare toilet rolls", desc:"A low woven tray sized for the top of the cistern or a bathroom shelf — spare rolls, a plant, done.", meta:"Low tray · bathroom & guest rooms" },
+  { id:"tissue",  name:"Woven Tissue Box Cover", cat:"natural", tag:"Natural fibre", img:"assets/tissue-cover.jpg", alt:"Natural woven tissue box cover with a tissue coming out of the top", desc:"Turns a plain tissue box into part of the room. Braided natural fibre in a warm honey tone.", meta:"Square cube size · natural fibre" },
+  { id:"seagrass", name:"Seagrass Basket with Handles", cat:"natural", tag:"Natural fibre", img:"assets/basket-seagrass.jpg", alt:"Seagrass storage basket with braided handles, also used as a plant basket", desc:"A smaller natural-fibre line alongside our cotton rope core range — storage, laundry or a plant, with braided handles.", meta:"Natural fibre · braided handles" }
+];
+
+var grid = document.getElementById('productGrid');
+var cart = {}; // id -> qty
+
+function renderProducts(filter){
+  grid.innerHTML = '';
+  PRODUCTS.forEach(function(p){
+    if(filter !== 'all' && p.cat !== filter) return;
+    var card = document.createElement('article');
+    card.className = 'card';
+    var inCart = cart[p.id] || 0;
+    card.innerHTML =
+      '<div class="ph"><img src="'+p.img+'" alt="'+p.alt+'" loading="lazy"></div>' +
+      '<div class="body">' +
+        '<span class="tag">'+p.tag+'</span>' +
+        '<h3>'+p.name+'</h3>' +
+        '<p>'+p.desc+'</p>' +
+        '<p class="meta">'+p.meta+'</p>' +
+        '<div class="foot"><span class="price-note">Trade price on request</span>' +
+        '<button type="button" class="add'+(inCart?' added':'')+'" data-add="'+p.id+'">'+(inCart ? 'Added × '+inCart : 'Add to enquiry')+'</button></div>' +
+      '</div>';
+    grid.appendChild(card);
+  });
+}
+
+var currentFilter = 'all';
+document.querySelectorAll('.filters button').forEach(function(b){
+  b.addEventListener('click', function(){
+    document.querySelectorAll('.filters button').forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+    b.setAttribute('aria-pressed','true');
+    currentFilter = b.getAttribute('data-filter');
+    renderProducts(currentFilter);
+  });
+});
+
+grid.addEventListener('click', function(e){
+  var btn = e.target.closest('[data-add]');
+  if(!btn) return;
+  var id = btn.getAttribute('data-add');
+  cart[id] = (cart[id] || 0) + 1;
+  updateCartUI();
+  renderProducts(currentFilter);
+  var p = PRODUCTS.filter(function(x){return x.id===id;})[0];
+  showToast('Added: ' + p.name);
+});
+
+function cartCountTotal(){
+  var n = 0; for(var k in cart) n += cart[k]; return n;
+}
+function updateCartUI(){
+  document.getElementById('cartCount').textContent = cartCountTotal();
+  var box = document.getElementById('cartItems');
+  var ids = Object.keys(cart);
+  if(!ids.length){
+    box.innerHTML = '<div class="empty">Your list is empty.<br>Add a few styles from the collection and send them all in one enquiry.</div>';
+    return;
+  }
+  box.innerHTML = '';
+  ids.forEach(function(id){
+    var p = PRODUCTS.filter(function(x){return x.id===id;})[0];
+    var row = document.createElement('div');
+    row.className = 'line-item';
+    row.innerHTML =
+      '<img src="'+p.img+'" alt="">' +
+      '<div class="li-body"><b>'+p.name+'</b>' +
+      '<span class="qty"><button type="button" data-dec="'+id+'" aria-label="Decrease quantity">−</button><output>'+cart[id]+'</output><button type="button" data-inc="'+id+'" aria-label="Increase quantity">+</button></span></div>' +
+      '<button type="button" class="remove" data-remove="'+id+'">Remove</button>';
+    box.appendChild(row);
+  });
+}
+document.getElementById('cartItems').addEventListener('click', function(e){
+  var inc = e.target.closest('[data-inc]'), dec = e.target.closest('[data-dec]'), rem = e.target.closest('[data-remove]');
+  if(inc){ cart[inc.getAttribute('data-inc')]++; }
+  else if(dec){ var id = dec.getAttribute('data-dec'); cart[id]--; if(cart[id] <= 0) delete cart[id]; }
+  else if(rem){ delete cart[rem.getAttribute('data-remove')]; }
+  else return;
+  updateCartUI(); renderProducts(currentFilter);
+});
+
+/* Drawer */
+var drawer = document.getElementById('drawer'), scrim = document.getElementById('scrim');
+function openDrawer(){ drawer.hidden = false; requestAnimationFrame(function(){ drawer.classList.add('open'); scrim.classList.add('open'); }); document.getElementById('closeCart').focus(); }
+function closeDrawer(){ drawer.classList.remove('open'); scrim.classList.remove('open'); setTimeout(function(){ drawer.hidden = true; }, 260); document.getElementById('openCart').focus(); }
+document.getElementById('openCart').addEventListener('click', openDrawer);
+document.getElementById('closeCart').addEventListener('click', closeDrawer);
+scrim.addEventListener('click', closeDrawer);
+document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !drawer.hidden) closeDrawer(); });
+
+/* Compose + send */
+function summaryText(){
+  var lines = ['Hello Goodies Hub, I would like a wholesale quote for:', ''];
+  var ids = Object.keys(cart);
+  if(!ids.length) lines = ['Hello Goodies Hub, I would like to ask about your woven baskets.', ''];
+  ids.forEach(function(id){
+    var p = PRODUCTS.filter(function(x){return x.id===id;})[0];
+    lines.push('• ' + p.name + ' × ' + cart[id]);
+  });
+  var name = document.getElementById('fName').value.trim();
+  var biz = document.getElementById('fBiz').value.trim();
+  var country = document.getElementById('fCountry').value.trim();
+  var note = document.getElementById('fNote').value.trim();
+  lines.push('');
+  if(name) lines.push('Name: ' + name);
+  if(biz) lines.push('Business: ' + biz);
+  if(country) lines.push('Country: ' + country);
+  if(note) lines.push('Notes: ' + note);
+  return lines.join('\n');
+}
+document.getElementById('sendWhats').addEventListener('click', function(){
+  window.open('https://wa.me/8613812631474?text=' + encodeURIComponent(summaryText()), '_blank', 'noopener');
+});
+document.getElementById('sendMail').addEventListener('click', function(){
+  var a = document.createElement('a');
+  a.href = 'mailto:erickezhang@gmail.com?subject=' + encodeURIComponent('Goodies Hub — wholesale enquiry') + '&body=' + encodeURIComponent(summaryText());
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+});
+document.getElementById('copySummary').addEventListener('click', function(){
+  var text = summaryText();
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(function(){ showToast('Order summary copied'); }, function(){ fallbackCopy(text); });
+  } else fallbackCopy(text);
+});
+function fallbackCopy(text){
+  var ta = document.createElement('textarea');
+  ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); showToast('Order summary copied'); }
+  catch(e){ showToast('Copy not available — use WhatsApp or Email'); }
+  document.body.removeChild(ta);
+}
+
+/* Toast */
+var toastTimer = null;
+function showToast(msg){
+  var t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+}
+
+renderProducts('all');
+updateCartUI();
+</script>
+</body>
+</html>
